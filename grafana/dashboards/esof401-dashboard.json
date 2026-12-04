@@ -1,9 +1,12 @@
-
 {
   "id": null,
   "uid": "esof401-dashboard",
   "title": "ESOF401 Todo API Monitoring",
-  "tags": ["ESOF401", "Flask", "Prometheus"],
+  "tags": [
+    "ESOF401",
+    "Flask",
+    "Prometheus"
+  ],
   "timezone": "browser",
   "schemaVersion": 39,
   "version": 1,
@@ -69,7 +72,7 @@
       },
       "targets": [
         {
-          "expr": "sum(rate(http_requests_total{status=~\"5..\"}[1m]))",
+          "expr": "sum(rate(http_requests_total{status=~\"5..\"}[5m]))",
           "legendFormat": "5xx errors",
           "refId": "A"
         }
